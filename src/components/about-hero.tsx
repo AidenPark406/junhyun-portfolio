@@ -6,7 +6,6 @@ import { AnimatePresence } from "framer-motion";
 import FadeUp from "@/animation/fade-up";
 import FadeRight from "@/animation/fade-right";
 import heroProfileImg from "@/public/images/heroProfile.png";
-import DuotoneImage from "./duotone-image";
 
 export default function AboutHero() {
   return (
@@ -14,15 +13,13 @@ export default function AboutHero() {
       <div className="w-full sm:w-1/2 md:w-2/3 lg:inline-block lg:h-full lg:w-1/2">
         <AnimatePresence>
           <FadeUp key="hero-image" duration={0.6}>
-            <DuotoneImage
+            <Image
               src={heroProfileImg}
-              width={100}
-              height={100}
-              className="h-auto w-full px-0 xl:px-16"
+              width={1024}
+              height={1024}
               alt="Junhyun Park"
-              lightColor="#E0FFFF"
-              darkColor="#004D4D"
-              unoptimized
+              className="mx-auto h-auto w-full max-w-sm rounded-2xl object-cover shadow-lg lg:max-w-md"
+              priority
             />
           </FadeUp>
         </AnimatePresence>

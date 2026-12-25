@@ -38,13 +38,15 @@ export default function LandingHero() {
         <div className="mx-auto max-w-7xl">
           <AnimatePresence>
             <FadeUp key="title-main" duration={0.6}>
-              <h1 className="bg-accent bg-clip-text py-2 text-5xl font-bold text-transparent sm:text-6xl md:text-7xl xl:text-8xl">
+              <h1 className="bg-accent bg-clip-text pb-1 pt-2 text-5xl font-bold leading-tight text-transparent sm:text-6xl md:text-7xl xl:text-8xl">
                 Junhyun Park
               </h1>
-              <span className="text-xl font-semibold text-zinc-900 dark:text-zinc-100 md:text-3xl">
-                Computer Science Student @ University of Michigan (&apos;28)
-                &nbsp;·&nbsp; Software &amp; Gameplay Engineering
-              </span>
+              <p className="mt-3 text-xl font-semibold leading-snug text-zinc-900 dark:text-zinc-100 sm:text-2xl md:text-3xl">
+                Computer Science @ University of Michigan (&apos;28)
+                <span className="block text-lg font-medium text-zinc-600 dark:text-zinc-400 sm:text-xl md:text-2xl">
+                  Software &amp; Gameplay Engineering
+                </span>
+              </p>
             </FadeUp>
             <FadeUp key="description" duration={0.6} delay={0.2}>
               <div className="mt-8 max-w-3xl text-base font-semibold text-zinc-900 dark:text-zinc-200 sm:text-base md:text-xl">
