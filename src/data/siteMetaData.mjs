@@ -7,8 +7,7 @@ export const siteMetadata = {
   language: "en-us",
   theme: "light",
   siteName: "junhyunpark",
-  // Update this once the live domain is known (used for canonical URLs, Open Graph and sitemap.xml).
-  siteUrl: "https://junhyunpark.vercel.app",
+  siteUrl: "https://junhyun-portfolio.vercel.app",
   siteRepo: "https://github.com/AidenPark406",
   siteLogo: "/favicon.ico",
   image: "/static/homepage.png",
