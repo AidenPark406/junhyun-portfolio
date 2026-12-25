@@ -18,14 +18,6 @@ export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
       "Built a web platform that matches students with tutors based on specific academic needs. Completed initial alpha testing and incorporated user feedback in preparation for broader testing.",
   },
   {
-    title: "Online STEM Tutor & Webmaster",
-    organisation: { name: "Reboot Youth / King Academy" },
-    date: "Jun 2026 – Present",
-    location: "Remote",
-    description:
-      "Instructed 40+ middle- and high-school students online across AP Physics, AP Calculus, AP Statistics, and AP Chemistry, coaching a previously failing student to an A. Developed and maintained responsive websites using HTML, CSS, JavaScript, and Bootstrap, managing hosting and deployment.",
-  },
-  {
     title: "Playtester",
     organisation: { name: "Antimatter Dimensions: Endgame (Incremental Mod)" },
     date: "Jan 2026 – Present",
@@ -72,6 +64,14 @@ export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
     location: "Teterboro, NJ",
     description:
       "Led a competitive cybersecurity team to 2nd place in New Jersey and a Platinum Tier semifinal appearance in CyberPatriot XVI by hardening Windows 10 systems across competition rounds.",
+  },
+  {
+    title: "Online STEM Tutor & Webmaster",
+    organisation: { name: "King Academy / Reboot Youth" },
+    date: "Sep 2021 – Present",
+    location: "Remote",
+    description:
+      "Instructed 40+ middle- and high-school students online across AP Physics, AP Calculus, AP Statistics, and AP Chemistry, coaching a previously failing student to an A. Developed and maintained responsive websites using HTML, CSS, JavaScript, and Bootstrap, managing hosting and deployment.",
   },
   {
     title: "Founder",

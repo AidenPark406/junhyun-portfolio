@@ -44,7 +44,7 @@ export default function LandingHero() {
               <p className="mt-3 text-xl font-semibold leading-snug text-zinc-900 dark:text-zinc-100 sm:text-2xl md:text-3xl">
                 Computer Science @ University of Michigan (&apos;28)
                 <span className="block text-lg font-medium text-zinc-600 dark:text-zinc-400 sm:text-xl md:text-2xl">
-                  Software &amp; Gameplay Engineering
+                  Software, AI &amp; Gameplay Engineering
                 </span>
               </p>
             </FadeUp>

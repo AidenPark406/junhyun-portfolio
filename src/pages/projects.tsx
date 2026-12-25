@@ -8,7 +8,7 @@ export default function Projects() {
   return (
     <>
       <NextSeo
-        title="Projects by Junhyun Park - Software & Gameplay Engineering Portfolio"
+        title="Projects by Junhyun Park - Software, AI & Gameplay Engineering Portfolio"
         description="Explore projects by Junhyun Park (Aiden) — CNN research on Riichi Mahjong, rhythm-game hardware, TutorMatch, game playtesting, and responsive web development."
         canonical={`${siteMetadata.siteUrl}/projects`}
         openGraph={{
@@ -54,7 +54,7 @@ export default function Projects() {
           <div className="mx-auto mt-16 max-w-5xl text-center text-foreground md:mt-28">
             <span className="text-xl font-bold md:text-2xl">
               I&apos;m always building — from rhythm-game hardware to ML
-              research — and I&apos;m looking for Summer 2027 software and
+              research — and I&apos;m looking for Summer 2027 software, AI, and
               gameplay engineering internships.
             </span>
             <p className="mt-10 text-base md:text-xl">

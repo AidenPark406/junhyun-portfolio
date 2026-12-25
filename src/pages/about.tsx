@@ -16,7 +16,7 @@ export default function About() {
         canonical={`${siteMetadata.siteUrl}/about`}
         openGraph={{
           url: `${siteMetadata.siteUrl}/about`,
-          title: "About Junhyun Park - Software & Gameplay Engineering",
+          title: "About Junhyun Park - Software, AI & Gameplay Engineering",
           description:
             "University of Michigan Computer Science student ('28) with experience in ML research, rhythm-game hardware, web development, and playtesting.",
           images: [

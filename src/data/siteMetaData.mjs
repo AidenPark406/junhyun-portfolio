@@ -3,7 +3,7 @@ export const siteMetadata = {
   author: "Junhyun Park",
   headerTitle: "Junhyun Park",
   description:
-    "Portfolio of Junhyun Park (Aiden) — Computer Science student at the University of Michigan ('28) focused on software and gameplay engineering.",
+    "Portfolio of Junhyun Park (Aiden) — Computer Science student at the University of Michigan ('28) focused on software, AI, and gameplay engineering.",
   language: "en-us",
   theme: "light",
   siteName: "junhyunpark",

@@ -97,7 +97,7 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
     ],
   },
   {
-    name: "Reboot Youth & Learn Together Dream Together — Online STEM Tutor & Webmaster",
+    name: "King Academy / Reboot Youth & Learn Together Dream Together — Online STEM Tutor & Webmaster",
     favicon: "/favicon.ico",
     imageUrl: [
       "/images/projects/websitesRebootHome.webp",
@@ -105,7 +105,7 @@ export const PROJECTS_CARD: ProjectCardProps[] = [
       "/images/projects/websitesLtdHome.webp",
     ],
     description:
-      "Online STEM Tutor & Webmaster (Jun 2026 – Present). Instructed 40+ middle- and high-school students online across AP Physics, AP Calculus, AP Statistics, and AP Chemistry, coaching a previously failing student to an A. Built and maintained responsive websites for Reboot Youth and Learn Together Dream Together (Founder, Sep 2021 – Present) using HTML, CSS, JavaScript, and Bootstrap — including Formspree-powered contact forms — deployed live on GitHub Pages.",
+      "Online STEM Tutor & Webmaster — King Academy / Reboot Youth (Sep 2021 – Present). Instructed 40+ middle- and high-school students online across AP Physics, AP Calculus, AP Statistics, and AP Chemistry, coaching a previously failing student to an A. Built and maintained responsive websites for King Academy / Reboot Youth and Learn Together Dream Together (Founder, Sep 2021 – Present) using HTML, CSS, JavaScript, and Bootstrap — including Formspree-powered contact forms — deployed live on GitHub Pages.",
     links: [
       {
         label: "Reboot Youth",

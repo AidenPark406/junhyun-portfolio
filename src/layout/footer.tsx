@@ -14,11 +14,9 @@ export default function Footer() {
         <a
           href={`mailto:${siteMetadata.email}`}
           target="_blank"
-          className="mb-6 cursor-pointer text-center text-2xl font-bold underline sm:text-4xl lg:text-6xl"
+          className="mb-6 cursor-pointer break-words text-center text-[clamp(1rem,4.2vw,3.75rem)] font-bold leading-tight underline"
         >
-          <span>2junhyunpark@</span>
-          <br />
-          <span>gmail.com</span>
+          {siteMetadata.email}
         </a>
         <div className="flex justify-center">
           <ContactButton />

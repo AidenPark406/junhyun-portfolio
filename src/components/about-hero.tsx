@@ -35,9 +35,9 @@ export default function AboutHero() {
             <p className="mt-8 text-base font-medium text-zinc-900 dark:text-zinc-300 sm:text-lg md:text-lg">
               I go by Aiden. I&apos;m a B.S.E. Computer Science student at the
               University of Michigan (expected May 2028, GPA 3.497) interested
-              in software and gameplay engineering. I&apos;m an AWS Certified
-              Cloud Practitioner and fluent in English, Korean, Mandarin, and
-              Japanese.
+              in software, AI, and gameplay engineering. I&apos;m an AWS
+              Certified Cloud Practitioner and fluent in English, Korean,
+              Mandarin, and Japanese.
             </p>
           </FadeUp>
           <FadeUp key="description-2" duration={0.6} delay={0.4}>
